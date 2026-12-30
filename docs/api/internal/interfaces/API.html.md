@@ -34,7 +34,7 @@ createPlayground("#container").then(async (playground) => {
 
 #### Defined in
 
-[src/sdk/models.ts:1834](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1834)
+[src/sdk/models.ts:1805](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1805)
 
 ***
 
@@ -58,7 +58,7 @@ See [docs](https://livecodes.io/docs/sdk/js-ts#exec) for details.
 
 #### Defined in
 
-[src/sdk/models.ts:1817](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1817)
+[src/sdk/models.ts:1788](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1788)
 
 ***
 
@@ -92,7 +92,7 @@ createPlayground("#container").then(async (playground) => {
 
 #### Defined in
 
-[src/sdk/models.ts:1650](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1650)
+[src/sdk/models.ts:1621](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1621)
 
 ***
 
@@ -126,7 +126,7 @@ createPlayground("#container").then(async (playground) => {
 
 #### Defined in
 
-[src/sdk/models.ts:1728](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1728)
+[src/sdk/models.ts:1699](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1699)
 
 ***
 
@@ -159,7 +159,7 @@ createPlayground("#container").then(async (playground) => {
 
 #### Defined in
 
-[src/sdk/models.ts:1683](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1683)
+[src/sdk/models.ts:1654](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1654)
 
 ***
 
@@ -193,7 +193,7 @@ createPlayground("#container").then(async (playground) => {
 
 #### Defined in
 
-[src/sdk/models.ts:1667](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1667)
+[src/sdk/models.ts:1638](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1638)
 
 ***
 
@@ -225,7 +225,7 @@ Use [`watch`](https://livecodes.io/docs/sdk/js-ts#watch) method instead.
 
 #### Defined in
 
-[src/sdk/models.ts:1765](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1765)
+[src/sdk/models.ts:1736](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1736)
 
 ***
 
@@ -252,7 +252,7 @@ createPlayground("#container").then(async (playground) => {
 
 #### Defined in
 
-[src/sdk/models.ts:1633](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1633)
+[src/sdk/models.ts:1604](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1604)
 
 ***
 
@@ -282,7 +282,7 @@ createPlayground("#container").then(async (playground) => {
 
 #### Defined in
 
-[src/sdk/models.ts:1758](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1758)
+[src/sdk/models.ts:1729](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1729)
 
 ***
 
@@ -324,7 +324,7 @@ createPlayground("#container").then(async (playground) => {
 
 #### Defined in
 
-[src/sdk/models.ts:1707](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1707)
+[src/sdk/models.ts:1678](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1678)
 
 ***
 
@@ -367,7 +367,7 @@ await playground.show("console", { full: true });
 
 #### Defined in
 
-[src/sdk/models.ts:1742](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1742)
+[src/sdk/models.ts:1713](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1713)
 
 ***
 
@@ -421,4 +421,4 @@ createPlayground("#container").then((playground) => {
 
 #### Defined in
 
-[src/sdk/models.ts:1810](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1810)
+[src/sdk/models.ts:1781](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1781)

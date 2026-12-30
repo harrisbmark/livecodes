@@ -12,7 +12,7 @@ Time taken to run the test in milliseconds.
 
 #### Defined in
 
-[src/sdk/models.ts:855](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L855)
+[src/sdk/models.ts:828](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L828)
 
 ***
 
@@ -24,7 +24,7 @@ Array of error messages if the test failed.
 
 #### Defined in
 
-[src/sdk/models.ts:857](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L857)
+[src/sdk/models.ts:830](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L830)
 
 ***
 
@@ -36,7 +36,7 @@ The status of the test.
 
 #### Defined in
 
-[src/sdk/models.ts:859](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L859)
+[src/sdk/models.ts:832](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L832)
 
 ***
 
@@ -48,4 +48,4 @@ The path to the test in the test suite.
 
 #### Defined in
 
-[src/sdk/models.ts:861](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L861)
+[src/sdk/models.ts:834](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L834)

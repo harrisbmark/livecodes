@@ -6,4 +6,4 @@ The app theme mode.
 
 ## Defined in
 
-[src/sdk/models.ts:424](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L424)
+[src/sdk/models.ts:404](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L404)

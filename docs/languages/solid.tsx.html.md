@@ -31,11 +31,11 @@ For usage, see documentation for [JSX](./jsx.html.md) and [TypeScript](./typescr
 
 ## Compiler
 
-[Official Solid compiler](https://github.com/solidjs/solid/tree/main/packages/babel-plugin) (`@solidjs/babel-plugin`)
+[Official Solid JSX compiler](https://github.com/ryansolid/dom-expressions/tree/main/packages/babel-plugin-jsx-dom-expressions) (`babel-preset-solid`)
 
 ### Version
 
-`@solidjs/babel-plugin`: v2.0.0
+`babel-preset-solid` version 1.9.10
 
 ## Code Formatting
 
@@ -43,7 +43,7 @@ Using [Prettier](https://prettier.io/).
 
 ## Custom Settings
 
-[Custom settings](../advanced/custom-settings.html.md) added to the property `solid.tsx` are passed to the Babel compiler during compile. Please check the [documentation](https://github.com/solidjs/solid/tree/main/packages/babel-plugin) for full reference.
+[Custom settings](../advanced/custom-settings.html.md) added to the property `solid.tsx` are passed to the Babel compiler during compile. Please check the [documentation](https://github.com/ryansolid/dom-expressions/tree/main/packages/babel-plugin-jsx-dom-expressions#plugin-options) for full reference.
 In addition, the option `disableAutoRender` can be set to `true` to disable [auto-rendering](./jsx#auto-rendering).
 
 Please note that custom settings should be valid JSON (i.e. functions are not allowed).

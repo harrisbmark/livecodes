@@ -34,4 +34,4 @@ This includes changes in:
 
 ## Defined in
 
-[src/sdk/models.ts:1568](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1568)
+[src/sdk/models.ts:1539](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1539)

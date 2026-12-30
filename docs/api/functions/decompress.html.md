@@ -38,4 +38,4 @@ if (decompressed) {
 
 ## Defined in
 
-[src/sdk/index.ts:550](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/index.ts#L550)
+[src/sdk/index.ts:550](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/index.ts#L550)
