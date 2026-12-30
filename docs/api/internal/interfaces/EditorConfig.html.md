@@ -22,7 +22,7 @@ true
 
 #### Defined in
 
-[src/sdk/models.ts:1118](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1118)
+[src/sdk/models.ts:1147](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1147)
 
 ***
 
@@ -46,7 +46,7 @@ undefined
 
 #### Defined in
 
-[src/sdk/models.ts:1039](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1039)
+[src/sdk/models.ts:1068](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1068)
 
 ***
 
@@ -58,7 +58,7 @@ Sets [editor mode](https://livecodes.io/docs/features/editor-settings#editor-mod
 
 #### Defined in
 
-[src/sdk/models.ts:1135](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1135)
+[src/sdk/models.ts:1164](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1164)
 
 ***
 
@@ -94,7 +94,7 @@ See docs for [editor themes](https://livecodes.io/docs/configuration/configurati
 
 #### Defined in
 
-[src/sdk/models.ts:1065](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1065)
+[src/sdk/models.ts:1094](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1094)
 
 ***
 
@@ -112,7 +112,7 @@ true
 
 #### Defined in
 
-[src/sdk/models.ts:1130](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1130)
+[src/sdk/models.ts:1159](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1159)
 
 ***
 
@@ -130,7 +130,7 @@ false
 
 #### Defined in
 
-[src/sdk/models.ts:1112](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1112)
+[src/sdk/models.ts:1141](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1141)
 
 ***
 
@@ -142,7 +142,7 @@ Sets the [code editor](https://livecodes.io/docs/features/editor-settings) font 
 
 #### Defined in
 
-[src/sdk/models.ts:1070](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1070)
+[src/sdk/models.ts:1099](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1099)
 
 ***
 
@@ -162,7 +162,7 @@ undefined
 
 #### Defined in
 
-[src/sdk/models.ts:1078](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1078)
+[src/sdk/models.ts:1107](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1107)
 
 ***
 
@@ -180,7 +180,7 @@ true
 
 #### Defined in
 
-[src/sdk/models.ts:1100](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1100)
+[src/sdk/models.ts:1129](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1129)
 
 ***
 
@@ -198,7 +198,7 @@ false
 
 #### Defined in
 
-[src/sdk/models.ts:1124](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1124)
+[src/sdk/models.ts:1153](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1153)
 
 ***
 
@@ -218,7 +218,7 @@ Also used in [code formatting](https://livecodes.io/docs/features/code-format).
 
 #### Defined in
 
-[src/sdk/models.ts:1094](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1094)
+[src/sdk/models.ts:1123](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1123)
 
 ***
 
@@ -236,7 +236,7 @@ Sets the app [theme](https://livecodes.io/docs/features/themes) to light/dark mo
 
 #### Defined in
 
-[src/sdk/models.ts:1045](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1045)
+[src/sdk/models.ts:1074](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1074)
 
 ***
 
@@ -255,7 +255,7 @@ undefined
 
 #### Defined in
 
-[src/sdk/models.ts:1052](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1052)
+[src/sdk/models.ts:1081](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1081)
 
 ***
 
@@ -275,7 +275,7 @@ false
 
 #### Defined in
 
-[src/sdk/models.ts:1086](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1086)
+[src/sdk/models.ts:1115](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1115)
 
 ***
 
@@ -293,4 +293,4 @@ false
 
 #### Defined in
 
-[src/sdk/models.ts:1106](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1106)
+[src/sdk/models.ts:1135](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1135)

@@ -22,7 +22,7 @@ true
 
 #### Defined in
 
-[src/sdk/models.ts:1010](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1010)
+[src/sdk/models.ts:1039](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1039)
 
 ***
 
@@ -40,7 +40,7 @@ false
 
 #### Defined in
 
-[src/sdk/models.ts:1015](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1015)
+[src/sdk/models.ts:1044](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1044)
 
 ***
 
@@ -58,7 +58,7 @@ The number of spaces per indentation-level.
 
 #### Defined in
 
-[src/sdk/models.ts:1004](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1004)
+[src/sdk/models.ts:1033](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1033)
 
 ***
 
@@ -76,7 +76,7 @@ true
 
 #### Defined in
 
-[src/sdk/models.ts:1021](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1021)
+[src/sdk/models.ts:1050](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1050)
 
 ***
 
@@ -94,4 +94,4 @@ false
 
 #### Defined in
 
-[src/sdk/models.ts:998](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L998)
+[src/sdk/models.ts:1027](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1027)
