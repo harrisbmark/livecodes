@@ -8,4 +8,4 @@ See [docs](https://livecodes.io/docs/configuration/configuration-object#editorth
 
 ## Defined in
 
-[src/sdk/models.ts:809](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L809)
+[src/sdk/models.ts:836](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L836)

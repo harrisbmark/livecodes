@@ -18,7 +18,7 @@ Defaults to the last used editor for user, otherwise `"markup"`
 
 #### Defined in
 
-[src/sdk/models.ts:1319](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1319)
+[src/sdk/models.ts:1348](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1348)
 
 ***
 
@@ -30,7 +30,7 @@ Defaults to the last used editor for user, otherwise `"markup"`
 
 #### Defined in
 
-[src/sdk/models.ts:1366](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1366)
+[src/sdk/models.ts:1395](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1395)
 
 ***
 
@@ -420,9 +420,29 @@ Defines [custom settings](https://livecodes.io/docs/advanced/custom-settings) fo
 
 > **ejs**: `any`
 
+#### elixir
+
+> **elixir**: `any`
+
+#### elixir-wasm
+
+> **elixir-wasm**: `any`
+
 #### elm
 
 > **elm**: `any`
+
+#### erl
+
+> **erl**: `any`
+
+#### erlang
+
+> **erlang**: `any`
+
+#### erlang-wasm
+
+> **erlang-wasm**: `any`
 
 #### es
 
@@ -431,6 +451,14 @@ Defines [custom settings](https://livecodes.io/docs/advanced/custom-settings) fo
 #### eta
 
 > **eta**: `any`
+
+#### ex
+
+> **ex**: `any`
+
+#### exs
+
+> **exs**: `any`
 
 #### f
 
@@ -604,6 +632,14 @@ Defines [custom settings](https://livecodes.io/docs/advanced/custom-settings) fo
 
 > `optional` **imports**: `Record`\<`string`, `string`\>
 
+#### io
+
+> **io**: `any`
+
+#### iolang
+
+> **iolang**: `any`
+
 #### ixx
 
 > **ixx**: `any`
@@ -676,6 +712,22 @@ Defines [custom settings](https://livecodes.io/docs/advanced/custom-settings) fo
 
 > **julia**: `any`
 
+#### kotlin
+
+> **kotlin**: `any`
+
+#### kt
+
+> **kt**: `any`
+
+#### kts
+
+> **kts**: `any`
+
+#### latex
+
+> **latex**: `any`
+
 #### less
 
 > **less**: `any`
@@ -711,6 +763,10 @@ Defines [custom settings](https://livecodes.io/docs/advanced/custom-settings) fo
 #### ls
 
 > **ls**: `any`
+
+#### ltx
+
+> **ltx**: `any`
 
 #### lua
 
@@ -1198,11 +1254,15 @@ Defines [custom settings](https://livecodes.io/docs/advanced/custom-settings) fo
 
 #### scriptType?
 
-> `optional` **scriptType**: `""` \| `"module"` \| `"application/javascript"` \| `"application/ecmascript"` \| `"text/javascript"` \| `"text/ecmascript"` \| `"text/liquid"` \| `"text/python"` \| `"text/r"` \| `"text/ruby-wasm"` \| `"text/scala-wasm"` \| `"text/x-uniter-php"` \| `"text/php-wasm"` \| `"text/c-wasm"` \| `"text/cpp"` \| `"text/cpp-wasm"` \| `"text/objc-wasm"` \| `"text/objcpp-wasm"` \| `"text/nim-wasm"` \| `"text/java"` \| `"text/csharp-wasm"` \| `"text/razor"` \| `"text/fanak"` \| `"text/vb-wasm"` \| `"text/perl"` \| `"text/julia"` \| `"text/biwascheme"` \| `"text/commonlisp"` \| `"text/tcl"` \| `"text/prolog"` \| `"text/haskell"` \| `"text/haskell-wasm"` \| `"text/minizinc"` \| `"text/go-wasm"` \| `"text/zig-wasm"` \| `"text/v-wasm"` \| `"application/json"` \| `"application/lua"` \| `"text/fennel"` \| `"application/wasm-uint8"`
+> `optional` **scriptType**: `""` \| `"module"` \| `"application/javascript"` \| `"application/ecmascript"` \| `"text/javascript"` \| `"text/ecmascript"` \| `"text/liquid"` \| `"text/python"` \| `"text/r"` \| `"text/ruby-wasm"` \| `"text/scala-wasm"` \| `"text/x-uniter-php"` \| `"text/php-wasm"` \| `"text/c-wasm"` \| `"text/cpp"` \| `"text/cpp-wasm"` \| `"text/objc-wasm"` \| `"text/objcpp-wasm"` \| `"text/nim-wasm"` \| `"text/java"` \| `"text/csharp-wasm"` \| `"text/razor"` \| `"text/fanak"` \| `"text/vb-wasm"` \| `"text/perl"` \| `"text/julia"` \| `"text/biwascheme"` \| `"text/commonlisp"` \| `"text/tcl"` \| `"text/prolog"` \| `"text/haskell"` \| `"text/haskell-wasm"` \| `"text/minizinc"` \| `"text/go-wasm"` \| `"text/zig-wasm"` \| `"text/v-wasm"` \| `"text/elixir-wasm"` \| `"text/erlang-wasm"` \| `"application/json"` \| `"application/lua"` \| `"text/fennel"` \| `"application/wasm-uint8"`
 
 #### scss
 
 > **scss**: `any`
+
+#### self
+
+> **self**: `any`
 
 #### solid
 
@@ -1292,6 +1352,10 @@ Defines [custom settings](https://livecodes.io/docs/advanced/custom-settings) fo
 
 > `optional` **prerender**: `boolean`
 
+#### tex
+
+> **tex**: `any`
+
 #### tl
 
 > **tl**: `any`
@@ -1312,6 +1376,10 @@ Defines [custom settings](https://livecodes.io/docs/advanced/custom-settings) fo
 
 > **twig**: `any`
 
+#### typ
+
+> **typ**: `any`
+
 #### types?
 
 > `optional` **types**: [`Types`](Types.md)
@@ -1319,6 +1387,10 @@ Defines [custom settings](https://livecodes.io/docs/advanced/custom-settings) fo
 #### typescript
 
 > **typescript**: `any`
+
+#### typst
+
+> **typst**: `any`
 
 #### unocss
 
@@ -1403,6 +1475,14 @@ Defines [custom settings](https://livecodes.io/docs/advanced/custom-settings) fo
 #### wasm.cs
 
 > **cs**: `any`
+
+#### wasm.erl
+
+> **erl**: `any`
+
+#### wasm.ex
+
+> **ex**: `any`
 
 #### wasm.fs
 
@@ -1518,7 +1598,7 @@ Defines [custom settings](https://livecodes.io/docs/advanced/custom-settings) fo
 
 #### Defined in
 
-[src/sdk/models.ts:1378](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1378)
+[src/sdk/models.ts:1407](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1407)
 
 ***
 
@@ -1537,7 +1617,7 @@ and [result page](https://livecodes.io/docs/features/result) description meta ta
 
 #### Defined in
 
-[src/sdk/models.ts:1289](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1289)
+[src/sdk/models.ts:1318](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1318)
 
 ***
 
@@ -1555,7 +1635,7 @@ Content added to the [result page](https://livecodes.io/docs/features/result) `<
 
 #### Defined in
 
-[src/sdk/models.ts:1295](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1295)
+[src/sdk/models.ts:1324](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1324)
 
 ***
 
@@ -1575,7 +1655,7 @@ It can be an object or a string.
 
 #### Defined in
 
-[src/sdk/models.ts:1304](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1304)
+[src/sdk/models.ts:1333](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1333)
 
 ***
 
@@ -1612,13 +1692,13 @@ and [Custom Module Resolution](https://livecodes.io/docs/features/module-resolut
 
 #### Defined in
 
-[src/sdk/models.ts:1404](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1404)
+[src/sdk/models.ts:1433](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1433)
 
 ***
 
 ### languages
 
-> **languages**: `undefined` \| (`"html"` \| `"htm"` \| `"markdown"` \| `"md"` \| `"mdown"` \| `"mkdn"` \| `"mdx"` \| `"astro"` \| `"pug"` \| `"jade"` \| `"haml"` \| `"asciidoc"` \| `"adoc"` \| `"asc"` \| `"mustache"` \| `"handlebars"` \| `"hbs"` \| `"ejs"` \| `"eta"` \| `"nunjucks"` \| `"njk"` \| `"liquid"` \| `"liquidjs"` \| `"dot"` \| `"twig"` \| `"vento"` \| `"vto"` \| `"art-template"` \| `"art"` \| `"jinja"` \| `"bbcode"` \| `"bb"` \| `"mjml"` \| `"diagrams"` \| `"diagram"` \| `"graph"` \| `"plt"` \| `"richtext"` \| `"rte"` \| `"rich"` \| `"rte.html"` \| `"css"` \| `"scss"` \| `"sass"` \| `"less"` \| `"stylus"` \| `"styl"` \| `"stylis"` \| `"postcss"` \| `"javascript"` \| `"js"` \| `"mjs"` \| `"json"` \| `"babel"` \| `"es"` \| `"sucrase"` \| `"typescript"` \| `"flow"` \| `"ts"` \| `"mts"` \| `"jsx"` \| `"tsx"` \| `"react"` \| `"react-jsx"` \| `"react.jsx"` \| `"react-tsx"` \| `"react.tsx"` \| `"react-native"` \| `"react-native.jsx"` \| `"react-native-tsx"` \| `"react-native.tsx"` \| `"vue"` \| `"vue3"` \| `"vue2"` \| `"vue-app"` \| `"app.vue"` \| `"svelte"` \| `"svelte-app"` \| `"app.svelte"` \| `"stencil"` \| `"stencil.tsx"` \| `"solid"` \| `"solid.jsx"` \| `"solid.tsx"` \| `"riot"` \| `"riotjs"` \| `"malina"` \| `"malinajs"` \| `"ripple"` \| `"ripplejs"` \| `"xht"` \| `"coffeescript"` \| `"coffee"` \| `"livescript"` \| `"ls"` \| `"civet"` \| `"clio"` \| `"imba"` \| `"elm"` \| `"assemblyscript"` \| `"as"` \| `"python"` \| `"py"` \| `"pyodide"` \| `"python-wasm"` \| `"py-wasm"` \| `"pythonwasm"` \| `"pywasm"` \| `"py3"` \| `"wasm.py"` \| `"r"` \| `"rlang"` \| `"rstats"` \| `"r-wasm"` \| `"ruby"` \| `"rb"` \| `"ruby-wasm"` \| `"wasm.rb"` \| `"rubywasm"` \| `"go"` \| `"golang"` \| `"go-wasm"` \| `"wasm.go"` \| `"gowasm"` \| `"php"` \| `"php-wasm"` \| `"phpwasm"` \| `"wasm.php"` \| `"cpp"` \| `"cc"` \| `"c"` \| `"C"` \| `"cp"` \| `"cxx"` \| `"c++"` \| `"cppm"` \| `"ixx"` \| `"ii"` \| `"hpp"` \| `"h"` \| `"cwasm"` \| `"c-wasm"` \| `"wasm.c"` \| `"clang.c"` \| `"clang-c"` \| `"cobol"` \| `"cob"` \| `"cbl"` \| `"cpy"` \| `"gnucobol"` \| `"cobol-wasm"` \| `"wasm.cobol"` \| `"fortran"` \| `"f90"` \| `"f95"` \| `"f03"` \| `"f08"` \| `"f"` \| `"for"` \| `"ftn"` \| `"fortran-wasm"` \| `"lfortran"` \| `"d"` \| `"di"` \| `"dlang"` \| `"dmd"` \| `"d-wasm"` \| `"dart"` \| `"dartlang"` \| `"flutter"` \| `"v"` \| `"vlang"` \| `"v-wasm"` \| `"wasm.v"` \| `"vsh"` \| `"cpp-wasm"` \| `"cppwasm"` \| `"wasm.cpp"` \| `"clang"` \| `"clang.cpp"` \| `"clang-cpp"` \| `"objc"` \| `"objc-wasm"` \| `"objective-c"` \| `"wasm.m"` \| `"clang.m"` \| `"clang-objc"` \| `"m"` \| `"objcpp"` \| `"objcpp-wasm"` \| `"objc++"` \| `"objective-c++"` \| `"wasm.mm"` \| `"clang.mm"` \| `"clang-objcpp"` \| `"mm"` \| `"java"` \| `"java-wasm"` \| `"java-8"` \| `"java8"` \| `"csharp"` \| `"csharp-wasm"` \| `"cs"` \| `"cs-wasm"` \| `"wasm.cs"` \| `"blazor"` \| `"blazor-wasm"` \| `"razor"` \| `"razor-wasm"` \| `"wasm.razor"` \| `"vb"` \| `"vb-wasm"` \| `"vbnet"` \| `"wasm.vb"` \| `"fsharp"` \| `"fs"` \| `"fsx"` \| `"fsharp-wasm"` \| `"fs-wasm"` \| `"wasm.fs"` \| `"wasm.fsx"` \| `"fanak"` \| `"fnk"` \| `"rust"` \| `"rs"` \| `"rust-wasm"` \| `"rs-wasm"` \| `"wasm.rs"` \| `"scala"` \| `"scala-wasm"` \| `"wasm.scala"` \| `"pascal"` \| `"pas"` \| `"pp"` \| `"pas2js"` \| `"perl"` \| `"pl"` \| `"pm"` \| `"lua"` \| `"lua-wasm"` \| `"luawasm"` \| `"wasm.lua"` \| `"teal"` \| `"tl"` \| `"fennel"` \| `"fnl"` \| `"julia"` \| `"jl"` \| `"haskell"` \| `"hs"` \| `"lhs"` \| `"haskell-wasm"` \| `"hs-wasm"` \| `"wasm.hs"` \| `"hswasm"` \| `"scheme"` \| `"scm"` \| `"commonlisp"` \| `"common-lisp"` \| `"lisp"` \| `"clojurescript"` \| `"clojurescript-cherry"` \| `"cljs-cherry"` \| `"clojurescript-selfhosted"` \| `"cljs-selfhosted"` \| `"clojure"` \| `"cljs"` \| `"clj"` \| `"cljc"` \| `"edn"` \| `"gleam"` \| `"swift"` \| `"swift-wasm"` \| `"wasm.swift"` \| `"ada"` \| `"ada-wasm"` \| `"adb"` \| `"ads"` \| `"hac"` \| `"wasm.ada"` \| `"zig"` \| `"zig-wasm"` \| `"rescript"` \| `"res"` \| `"resi"` \| `"reason"` \| `"re"` \| `"rei"` \| `"ocaml"` \| `"ml"` \| `"mli"` \| `"ocaml-js"` \| `"js.ocaml"` \| `"js.ml"` \| `"rescript-ocaml"` \| `"cr"` \| `"crystal"` \| `"crystal-wasm"` \| `"odin"` \| `"odin-wasm"` \| `"nim"` \| `"nims"` \| `"nimble"` \| `"nim-wasm"` \| `"nimwasm"` \| `"wasm.nim"` \| `"nim-js"` \| `"js.nim"` \| `"janet"` \| `"janet-wasm"` \| `"wasm.janet"` \| `"tcl"` \| `"wat"` \| `"wast"` \| `"webassembly"` \| `"wasm"` \| `"Binary"` \| `"assembly-wasm"` \| `"assembly"` \| `"asm"` \| `"asm-wasm"` \| `"x86"` \| `"x86-64"` \| `"nasm"` \| `"wasm.asm"` \| `"sql"` \| `"sqlite"` \| `"sqlite3"` \| `"pg.sql"` \| `"pgsql.sql"` \| `"pgsql"` \| `"pg"` \| `"pglite"` \| `"pglite.sql"` \| `"postgresql"` \| `"postgres"` \| `"postgre.sql"` \| `"postgresql.sql"` \| `"duckdb"` \| `"duckdb.sql"` \| `"prolog.pl"` \| `"prolog"` \| `"minizinc"` \| `"mzn"` \| `"dzn"` \| `"blockly"` \| `"blockly.xml"` \| `"xml"` \| `"pintora"` \| `"postcssImportUrl"` \| `"tailwindcss"` \| `"windicss"` \| `"unocss"` \| `"tokencss"` \| `"lightningcss"` \| `"autoprefixer"` \| `"postcssPresetEnv"` \| `"cssmodules"` \| `"purgecss"` \| `"cssnano"`)[]
+> **languages**: `undefined` \| (`"html"` \| `"htm"` \| `"markdown"` \| `"md"` \| `"mdown"` \| `"mkdn"` \| `"mdx"` \| `"astro"` \| `"pug"` \| `"jade"` \| `"haml"` \| `"asciidoc"` \| `"adoc"` \| `"asc"` \| `"typst"` \| `"typ"` \| `"latex"` \| `"tex"` \| `"ltx"` \| `"mustache"` \| `"handlebars"` \| `"hbs"` \| `"ejs"` \| `"eta"` \| `"nunjucks"` \| `"njk"` \| `"liquid"` \| `"liquidjs"` \| `"dot"` \| `"twig"` \| `"vento"` \| `"vto"` \| `"art-template"` \| `"art"` \| `"jinja"` \| `"bbcode"` \| `"bb"` \| `"mjml"` \| `"diagrams"` \| `"diagram"` \| `"graph"` \| `"plt"` \| `"richtext"` \| `"rte"` \| `"rich"` \| `"rte.html"` \| `"css"` \| `"scss"` \| `"sass"` \| `"less"` \| `"stylus"` \| `"styl"` \| `"stylis"` \| `"postcss"` \| `"javascript"` \| `"js"` \| `"mjs"` \| `"json"` \| `"babel"` \| `"es"` \| `"sucrase"` \| `"typescript"` \| `"flow"` \| `"ts"` \| `"mts"` \| `"jsx"` \| `"tsx"` \| `"react"` \| `"react-jsx"` \| `"react.jsx"` \| `"react-tsx"` \| `"react.tsx"` \| `"react-native"` \| `"react-native.jsx"` \| `"react-native-tsx"` \| `"react-native.tsx"` \| `"vue"` \| `"vue3"` \| `"vue2"` \| `"vue-app"` \| `"app.vue"` \| `"svelte"` \| `"svelte-app"` \| `"app.svelte"` \| `"stencil"` \| `"stencil.tsx"` \| `"solid"` \| `"solid.jsx"` \| `"solid.tsx"` \| `"riot"` \| `"riotjs"` \| `"malina"` \| `"malinajs"` \| `"ripple"` \| `"ripplejs"` \| `"xht"` \| `"coffeescript"` \| `"coffee"` \| `"livescript"` \| `"ls"` \| `"civet"` \| `"clio"` \| `"imba"` \| `"elm"` \| `"assemblyscript"` \| `"as"` \| `"python"` \| `"py"` \| `"pyodide"` \| `"python-wasm"` \| `"py-wasm"` \| `"pythonwasm"` \| `"pywasm"` \| `"py3"` \| `"wasm.py"` \| `"r"` \| `"rlang"` \| `"rstats"` \| `"r-wasm"` \| `"ruby"` \| `"rb"` \| `"ruby-wasm"` \| `"wasm.rb"` \| `"rubywasm"` \| `"go"` \| `"golang"` \| `"go-wasm"` \| `"wasm.go"` \| `"gowasm"` \| `"php"` \| `"php-wasm"` \| `"phpwasm"` \| `"wasm.php"` \| `"cpp"` \| `"cc"` \| `"c"` \| `"C"` \| `"cp"` \| `"cxx"` \| `"c++"` \| `"cppm"` \| `"ixx"` \| `"ii"` \| `"hpp"` \| `"h"` \| `"cwasm"` \| `"c-wasm"` \| `"wasm.c"` \| `"clang.c"` \| `"clang-c"` \| `"cobol"` \| `"cob"` \| `"cbl"` \| `"cpy"` \| `"gnucobol"` \| `"cobol-wasm"` \| `"wasm.cobol"` \| `"fortran"` \| `"f90"` \| `"f95"` \| `"f03"` \| `"f08"` \| `"f"` \| `"for"` \| `"ftn"` \| `"fortran-wasm"` \| `"lfortran"` \| `"d"` \| `"di"` \| `"dlang"` \| `"dmd"` \| `"d-wasm"` \| `"dart"` \| `"dartlang"` \| `"flutter"` \| `"v"` \| `"vlang"` \| `"v-wasm"` \| `"wasm.v"` \| `"vsh"` \| `"cpp-wasm"` \| `"cppwasm"` \| `"wasm.cpp"` \| `"clang"` \| `"clang.cpp"` \| `"clang-cpp"` \| `"objc"` \| `"objc-wasm"` \| `"objective-c"` \| `"wasm.m"` \| `"clang.m"` \| `"clang-objc"` \| `"m"` \| `"objcpp"` \| `"objcpp-wasm"` \| `"objc++"` \| `"objective-c++"` \| `"wasm.mm"` \| `"clang.mm"` \| `"clang-objcpp"` \| `"mm"` \| `"java"` \| `"java-wasm"` \| `"java-8"` \| `"java8"` \| `"csharp"` \| `"csharp-wasm"` \| `"cs"` \| `"cs-wasm"` \| `"wasm.cs"` \| `"blazor"` \| `"blazor-wasm"` \| `"razor"` \| `"razor-wasm"` \| `"wasm.razor"` \| `"vb"` \| `"vb-wasm"` \| `"vbnet"` \| `"wasm.vb"` \| `"fsharp"` \| `"fs"` \| `"fsx"` \| `"fsharp-wasm"` \| `"fs-wasm"` \| `"wasm.fs"` \| `"wasm.fsx"` \| `"fanak"` \| `"fnk"` \| `"elixir"` \| `"ex"` \| `"exs"` \| `"elixir-wasm"` \| `"wasm.ex"` \| `"erlang"` \| `"erl"` \| `"erlang-wasm"` \| `"wasm.erl"` \| `"rust"` \| `"rs"` \| `"rust-wasm"` \| `"rs-wasm"` \| `"wasm.rs"` \| `"scala"` \| `"scala-wasm"` \| `"wasm.scala"` \| `"pascal"` \| `"pas"` \| `"pp"` \| `"pas2js"` \| `"perl"` \| `"pl"` \| `"pm"` \| `"lua"` \| `"lua-wasm"` \| `"luawasm"` \| `"wasm.lua"` \| `"teal"` \| `"tl"` \| `"fennel"` \| `"fnl"` \| `"julia"` \| `"jl"` \| `"kotlin"` \| `"kt"` \| `"kts"` \| `"haskell"` \| `"hs"` \| `"lhs"` \| `"haskell-wasm"` \| `"hs-wasm"` \| `"wasm.hs"` \| `"hswasm"` \| `"scheme"` \| `"scm"` \| `"commonlisp"` \| `"common-lisp"` \| `"lisp"` \| `"clojurescript"` \| `"clojurescript-cherry"` \| `"cljs-cherry"` \| `"clojurescript-selfhosted"` \| `"cljs-selfhosted"` \| `"clojure"` \| `"cljs"` \| `"clj"` \| `"cljc"` \| `"edn"` \| `"gleam"` \| `"swift"` \| `"swift-wasm"` \| `"wasm.swift"` \| `"ada"` \| `"ada-wasm"` \| `"adb"` \| `"ads"` \| `"hac"` \| `"wasm.ada"` \| `"zig"` \| `"zig-wasm"` \| `"rescript"` \| `"res"` \| `"resi"` \| `"reason"` \| `"re"` \| `"rei"` \| `"ocaml"` \| `"ml"` \| `"mli"` \| `"ocaml-js"` \| `"js.ocaml"` \| `"js.ml"` \| `"rescript-ocaml"` \| `"cr"` \| `"crystal"` \| `"crystal-wasm"` \| `"odin"` \| `"odin-wasm"` \| `"nim"` \| `"nims"` \| `"nimble"` \| `"nim-wasm"` \| `"nimwasm"` \| `"wasm.nim"` \| `"nim-js"` \| `"js.nim"` \| `"janet"` \| `"janet-wasm"` \| `"wasm.janet"` \| `"io"` \| `"iolang"` \| `"self"` \| `"tcl"` \| `"wat"` \| `"wast"` \| `"webassembly"` \| `"wasm"` \| `"Binary"` \| `"assembly-wasm"` \| `"assembly"` \| `"asm"` \| `"asm-wasm"` \| `"x86"` \| `"x86-64"` \| `"nasm"` \| `"wasm.asm"` \| `"sql"` \| `"sqlite"` \| `"sqlite3"` \| `"pg.sql"` \| `"pgsql.sql"` \| `"pgsql"` \| `"pg"` \| `"pglite"` \| `"pglite.sql"` \| `"postgresql"` \| `"postgres"` \| `"postgre.sql"` \| `"postgresql.sql"` \| `"duckdb"` \| `"duckdb.sql"` \| `"prolog.pl"` \| `"prolog"` \| `"minizinc"` \| `"mzn"` \| `"dzn"` \| `"blockly"` \| `"blockly.xml"` \| `"xml"` \| `"pintora"` \| `"postcssImportUrl"` \| `"tailwindcss"` \| `"windicss"` \| `"unocss"` \| `"tokencss"` \| `"lightningcss"` \| `"autoprefixer"` \| `"postcssPresetEnv"` \| `"cssmodules"` \| `"purgecss"` \| `"cssnano"`)[]
 
 List of enabled languages.
 
@@ -1626,7 +1706,7 @@ Defaults to all supported languages in full app and only current editor language
 
 #### Defined in
 
-[src/sdk/models.ts:1326](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1326)
+[src/sdk/models.ts:1355](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1355)
 
 ***
 
@@ -1750,7 +1830,7 @@ overriding the default title set to the language name
 
 #### Defined in
 
-[src/sdk/models.ts:1334](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1334)
+[src/sdk/models.ts:1363](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1363)
 
 ***
 
@@ -1764,7 +1844,7 @@ For the list of available processors, see [Processor](https://livecodes.io/docs/
 
 #### Defined in
 
-[src/sdk/models.ts:1373](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1373)
+[src/sdk/models.ts:1402](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1402)
 
 ***
 
@@ -1888,7 +1968,7 @@ overriding the default title set to the language name
 
 #### Defined in
 
-[src/sdk/models.ts:1350](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1350)
+[src/sdk/models.ts:1379](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1379)
 
 ***
 
@@ -1900,7 +1980,7 @@ List of URLs for [external scripts](https://livecodes.io/docs/features/external-
 
 #### Defined in
 
-[src/sdk/models.ts:1360](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1360)
+[src/sdk/models.ts:1389](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1389)
 
 ***
 
@@ -2024,7 +2104,7 @@ overriding the default title set to the language name
 
 #### Defined in
 
-[src/sdk/models.ts:1342](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1342)
+[src/sdk/models.ts:1371](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1371)
 
 ***
 
@@ -2036,7 +2116,7 @@ List of URLs for [external stylesheets](https://livecodes.io/docs/features/exter
 
 #### Defined in
 
-[src/sdk/models.ts:1355](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1355)
+[src/sdk/models.ts:1384](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1384)
 
 ***
 
@@ -2055,7 +2135,7 @@ Used in [project](https://livecodes.io/docs/features/projects) filter and search
 
 #### Defined in
 
-[src/sdk/models.ts:1311](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1311)
+[src/sdk/models.ts:1340](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1340)
 
 ***
 
@@ -2068,7 +2148,7 @@ and content of [tests](https://livecodes.io/docs/features/tests).
 
 #### Defined in
 
-[src/sdk/models.ts:1440](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1440)
+[src/sdk/models.ts:1469](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1469)
 
 ***
 
@@ -2088,7 +2168,7 @@ Also used in project search.
 
 #### Defined in
 
-[src/sdk/models.ts:1282](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1282)
+[src/sdk/models.ts:1311](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1311)
 
 ***
 
@@ -2126,7 +2206,7 @@ and [Custom Types](https://livecodes.io/docs/features/intellisense#custom-types)
 
 #### Defined in
 
-[src/sdk/models.ts:1434](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1434)
+[src/sdk/models.ts:1463](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1463)
 
 ***
 
@@ -2140,4 +2220,4 @@ Version specified in [exported](https://livecodes.io/docs/features/export) proje
 
 #### Defined in
 
-[src/sdk/models.ts:1447](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1447)
+[src/sdk/models.ts:1476](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1476)

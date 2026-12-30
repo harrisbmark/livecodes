@@ -23,7 +23,7 @@ If supplied with an invalid URL, an error is thrown.
 
 #### Defined in
 
-[src/sdk/models.ts:1897](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1897)
+[src/sdk/models.ts:1926](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1926)
 
 ***
 
@@ -43,7 +43,7 @@ If supplied and is not an object or a valid URL, an error is thrown.
 
 #### Defined in
 
-[src/sdk/models.ts:1929](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1929)
+[src/sdk/models.ts:1958](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1958)
 
 ***
 
@@ -61,7 +61,7 @@ false
 
 #### Defined in
 
-[src/sdk/models.ts:1935](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1935)
+[src/sdk/models.ts:1964](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1964)
 
 ***
 
@@ -73,7 +73,7 @@ A resource to [import](https://livecodes.io/docs/features/import) (from any of t
 
 #### Defined in
 
-[src/sdk/models.ts:1940](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1940)
+[src/sdk/models.ts:1969](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1969)
 
 ***
 
@@ -95,7 +95,7 @@ false
 
 #### Defined in
 
-[src/sdk/models.ts:1951](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1951)
+[src/sdk/models.ts:1980](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1980)
 
 ***
 
@@ -117,7 +117,7 @@ Sets how the playground loads:
 
 #### Defined in
 
-[src/sdk/models.ts:1961](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1961)
+[src/sdk/models.ts:1990](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1990)
 
 ***
 
@@ -1235,9 +1235,29 @@ Defines [custom settings](https://livecodes.io/docs/advanced/custom-settings) fo
 
 > **ejs**: `any`
 
+#### customSettings.elixir
+
+> **elixir**: `any`
+
+#### customSettings.elixir-wasm
+
+> **elixir-wasm**: `any`
+
 #### customSettings.elm
 
 > **elm**: `any`
+
+#### customSettings.erl
+
+> **erl**: `any`
+
+#### customSettings.erlang
+
+> **erlang**: `any`
+
+#### customSettings.erlang-wasm
+
+> **erlang-wasm**: `any`
 
 #### customSettings.es
 
@@ -1246,6 +1266,14 @@ Defines [custom settings](https://livecodes.io/docs/advanced/custom-settings) fo
 #### customSettings.eta
 
 > **eta**: `any`
+
+#### customSettings.ex
+
+> **ex**: `any`
+
+#### customSettings.exs
+
+> **exs**: `any`
 
 #### customSettings.f
 
@@ -1419,6 +1447,14 @@ Defines [custom settings](https://livecodes.io/docs/advanced/custom-settings) fo
 
 > `optional` **imports**: `Record`\<`string`, `string`\>
 
+#### customSettings.io
+
+> **io**: `any`
+
+#### customSettings.iolang
+
+> **iolang**: `any`
+
 #### customSettings.ixx
 
 > **ixx**: `any`
@@ -1491,6 +1527,22 @@ Defines [custom settings](https://livecodes.io/docs/advanced/custom-settings) fo
 
 > **julia**: `any`
 
+#### customSettings.kotlin
+
+> **kotlin**: `any`
+
+#### customSettings.kt
+
+> **kt**: `any`
+
+#### customSettings.kts
+
+> **kts**: `any`
+
+#### customSettings.latex
+
+> **latex**: `any`
+
 #### customSettings.less
 
 > **less**: `any`
@@ -1526,6 +1578,10 @@ Defines [custom settings](https://livecodes.io/docs/advanced/custom-settings) fo
 #### customSettings.ls
 
 > **ls**: `any`
+
+#### customSettings.ltx
+
+> **ltx**: `any`
 
 #### customSettings.lua
 
@@ -2013,11 +2069,15 @@ Defines [custom settings](https://livecodes.io/docs/advanced/custom-settings) fo
 
 #### customSettings.scriptType?
 
-> `optional` **scriptType**: `""` \| `"module"` \| `"application/javascript"` \| `"application/ecmascript"` \| `"text/javascript"` \| `"text/ecmascript"` \| `"text/liquid"` \| `"text/python"` \| `"text/r"` \| `"text/ruby-wasm"` \| `"text/scala-wasm"` \| `"text/x-uniter-php"` \| `"text/php-wasm"` \| `"text/c-wasm"` \| `"text/cpp"` \| `"text/cpp-wasm"` \| `"text/objc-wasm"` \| `"text/objcpp-wasm"` \| `"text/nim-wasm"` \| `"text/java"` \| `"text/csharp-wasm"` \| `"text/razor"` \| `"text/fanak"` \| `"text/vb-wasm"` \| `"text/perl"` \| `"text/julia"` \| `"text/biwascheme"` \| `"text/commonlisp"` \| `"text/tcl"` \| `"text/prolog"` \| `"text/haskell"` \| `"text/haskell-wasm"` \| `"text/minizinc"` \| `"text/go-wasm"` \| `"text/zig-wasm"` \| `"text/v-wasm"` \| `"application/json"` \| `"application/lua"` \| `"text/fennel"` \| `"application/wasm-uint8"`
+> `optional` **scriptType**: `""` \| `"module"` \| `"application/javascript"` \| `"application/ecmascript"` \| `"text/javascript"` \| `"text/ecmascript"` \| `"text/liquid"` \| `"text/python"` \| `"text/r"` \| `"text/ruby-wasm"` \| `"text/scala-wasm"` \| `"text/x-uniter-php"` \| `"text/php-wasm"` \| `"text/c-wasm"` \| `"text/cpp"` \| `"text/cpp-wasm"` \| `"text/objc-wasm"` \| `"text/objcpp-wasm"` \| `"text/nim-wasm"` \| `"text/java"` \| `"text/csharp-wasm"` \| `"text/razor"` \| `"text/fanak"` \| `"text/vb-wasm"` \| `"text/perl"` \| `"text/julia"` \| `"text/biwascheme"` \| `"text/commonlisp"` \| `"text/tcl"` \| `"text/prolog"` \| `"text/haskell"` \| `"text/haskell-wasm"` \| `"text/minizinc"` \| `"text/go-wasm"` \| `"text/zig-wasm"` \| `"text/v-wasm"` \| `"text/elixir-wasm"` \| `"text/erlang-wasm"` \| `"application/json"` \| `"application/lua"` \| `"text/fennel"` \| `"application/wasm-uint8"`
 
 #### customSettings.scss
 
 > **scss**: `any`
+
+#### customSettings.self
+
+> **self**: `any`
 
 #### customSettings.solid
 
@@ -2107,6 +2167,10 @@ Defines [custom settings](https://livecodes.io/docs/advanced/custom-settings) fo
 
 > `optional` **prerender**: `boolean`
 
+#### customSettings.tex
+
+> **tex**: `any`
+
 #### customSettings.tl
 
 > **tl**: `any`
@@ -2127,6 +2191,10 @@ Defines [custom settings](https://livecodes.io/docs/advanced/custom-settings) fo
 
 > **twig**: `any`
 
+#### customSettings.typ
+
+> **typ**: `any`
+
 #### customSettings.types?
 
 > `optional` **types**: [`Types`](../internal/interfaces/Types.md)
@@ -2134,6 +2202,10 @@ Defines [custom settings](https://livecodes.io/docs/advanced/custom-settings) fo
 #### customSettings.typescript
 
 > **typescript**: `any`
+
+#### customSettings.typst
+
+> **typst**: `any`
 
 #### customSettings.unocss
 
@@ -2218,6 +2290,14 @@ Defines [custom settings](https://livecodes.io/docs/advanced/custom-settings) fo
 #### customSettings.wasm.cs
 
 > **cs**: `any`
+
+#### customSettings.wasm.erl
+
+> **erl**: `any`
+
+#### customSettings.wasm.ex
+
+> **ex**: `any`
 
 #### customSettings.wasm.fs
 
@@ -2564,6 +2644,22 @@ See docs for [editor themes](https://livecodes.io/docs/configuration/configurati
 
 > **ejs-selector**: `undefined` \| `string`
 
+#### elixir
+
+> **elixir**: `undefined` \| `string`
+
+#### elixir-selector
+
+> **elixir-selector**: `undefined` \| `string`
+
+#### elixir-wasm
+
+> **elixir-wasm**: `undefined` \| `string`
+
+#### elixir-wasm-selector
+
+> **elixir-wasm-selector**: `undefined` \| `string`
+
 #### elm
 
 > **elm**: `undefined` \| `string`
@@ -2588,6 +2684,30 @@ Enables [Emmet](https://livecodes.io/docs/features/editor-settings#emmet).
 true
 ```
 
+#### erl
+
+> **erl**: `undefined` \| `string`
+
+#### erl-selector
+
+> **erl-selector**: `undefined` \| `string`
+
+#### erlang
+
+> **erlang**: `undefined` \| `string`
+
+#### erlang-selector
+
+> **erlang-selector**: `undefined` \| `string`
+
+#### erlang-wasm
+
+> **erlang-wasm**: `undefined` \| `string`
+
+#### erlang-wasm-selector
+
+> **erlang-wasm-selector**: `undefined` \| `string`
+
 #### es
 
 > **es**: `undefined` \| `string`
@@ -2603,6 +2723,22 @@ true
 #### eta-selector
 
 > **eta-selector**: `undefined` \| `string`
+
+#### ex
+
+> **ex**: `undefined` \| `string`
+
+#### ex-selector
+
+> **ex-selector**: `undefined` \| `string`
+
+#### exs
+
+> **exs**: `undefined` \| `string`
+
+#### exs-selector
+
+> **exs-selector**: `undefined` \| `string`
 
 #### f
 
@@ -3063,6 +3199,22 @@ and [Custom Module Resolution](https://livecodes.io/docs/features/module-resolut
 
  \[`key`: `string`\]: `string`
 
+#### io
+
+> **io**: `undefined` \| `string`
+
+#### io-selector
+
+> **io-selector**: `undefined` \| `string`
+
+#### iolang
+
+> **iolang**: `undefined` \| `string`
+
+#### iolang-selector
+
+> **iolang-selector**: `undefined` \| `string`
+
 #### ixx
 
 > **ixx**: `undefined` \| `string`
@@ -3207,6 +3359,30 @@ and [Custom Module Resolution](https://livecodes.io/docs/features/module-resolut
 
 > **julia-selector**: `undefined` \| `string`
 
+#### kotlin
+
+> **kotlin**: `undefined` \| `string`
+
+#### kotlin-selector
+
+> **kotlin-selector**: `undefined` \| `string`
+
+#### kt
+
+> **kt**: `undefined` \| `string`
+
+#### kt-selector
+
+> **kt-selector**: `undefined` \| `string`
+
+#### kts
+
+> **kts**: `undefined` \| `string`
+
+#### kts-selector
+
+> **kts-selector**: `undefined` \| `string`
+
 #### lang?
 
 > `optional` **lang**: [`Language`](../type-aliases/Language.md)
@@ -3218,6 +3394,14 @@ and [Custom Module Resolution](https://livecodes.io/docs/features/module-resolut
 #### languages?
 
 > `optional` **languages**: `string`
+
+#### latex
+
+> **latex**: `undefined` \| `string`
+
+#### latex-selector
+
+> **latex-selector**: `undefined` \| `string`
 
 #### layout?
 
@@ -3341,6 +3525,14 @@ Sets how the playground loads:
 #### ls-selector
 
 > **ls-selector**: `undefined` \| `string`
+
+#### ltx
+
+> **ltx**: `undefined` \| `string`
+
+#### ltx-selector
+
+> **ltx-selector**: `undefined` \| `string`
 
 #### lua
 
@@ -3814,7 +4006,7 @@ Sets the [display mode](https://livecodes.io/docs/features/display-modes).
 
 #### params?
 
-> `optional` **params**: \{ appUrl?: string \| undefined; params?: ... \| undefined; config?: string \| (Partial\<Config\> & string) \| undefined; headless?: boolean \| undefined; import?: string \| undefined; ... 770 more ...; compiled?: "" \| ... 5 more ... \| undefined; \} \| undefined
+> `optional` **params**: \{ appUrl?: string \| undefined; params?: ... \| undefined; config?: string \| (Partial\<Config\> & string) \| undefined; headless?: boolean \| undefined; import?: string \| undefined; ... 810 more ...; compiled?: "" \| ... 5 more ... \| undefined; \} \| undefined
 
 An object that represents the [URL Query parameters](https://livecodes.io/docs/configuration/query-params), that can be used to configure the playground.
 
@@ -4634,6 +4826,14 @@ overriding the default title set to the language name
 
 > `optional` **sdkVersion**: `string`
 
+#### self
+
+> **self**: `undefined` \| `string`
+
+#### self-selector
+
+> **self-selector**: `undefined` \| `string`
+
 #### semicolons?
 
 > `optional` **semicolons**: `boolean`
@@ -4968,6 +5168,14 @@ Allowed valued can be found [here](https://livecodes.io/docs/api/internal/type-a
 Configures the [language](https://livecodes.io/docs/features/tests#supported-languages)
 and content of [tests](https://livecodes.io/docs/features/tests).
 
+#### tex
+
+> **tex**: `undefined` \| `string`
+
+#### tex-selector
+
+> **tex-selector**: `undefined` \| `string`
+
 #### theme?
 
 > `optional` **theme**: [`Theme`](../internal/type-aliases/Theme.md)
@@ -5055,6 +5263,14 @@ true
 
 > **twig-selector**: `undefined` \| `string`
 
+#### typ
+
+> **typ**: `undefined` \| `string`
+
+#### typ-selector
+
+> **typ-selector**: `undefined` \| `string`
+
 #### types?
 
 > `optional` **types**: `object`
@@ -5094,6 +5310,14 @@ and [Custom Types](https://livecodes.io/docs/features/intellisense#custom-types)
 #### typescript-selector
 
 > **typescript-selector**: `undefined` \| `string`
+
+#### typst
+
+> **typst**: `undefined` \| `string`
+
+#### typst-selector
+
+> **typst-selector**: `undefined` \| `string`
 
 #### useTabs?
 
@@ -5294,6 +5518,22 @@ The `view` option has been moved to `config.view`. For headless mode use `headle
 #### wasm.cs-selector
 
 > **cs-selector**: `undefined` \| `string`
+
+#### wasm.erl
+
+> **erl**: `undefined` \| `string`
+
+#### wasm.erl-selector
+
+> **erl-selector**: `undefined` \| `string`
+
+#### wasm.ex
+
+> **ex**: `undefined` \| `string`
+
+#### wasm.ex-selector
+
+> **ex-selector**: `undefined` \| `string`
 
 #### wasm.fs
 
@@ -5541,7 +5781,7 @@ Sets result page [zoom level](https://livecodes.io/docs/features/result#result-p
 
 #### Defined in
 
-[src/sdk/models.ts:1921](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1921)
+[src/sdk/models.ts:1950](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1950)
 
 ***
 
@@ -5554,7 +5794,7 @@ Allowed valued can be found [here](https://livecodes.io/docs/api/internal/type-a
 
 #### Defined in
 
-[src/sdk/models.ts:1967](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1967)
+[src/sdk/models.ts:1996](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L1996)
 
 ***
 
@@ -5578,4 +5818,4 @@ The `view` option has been moved to `config.view`. For headless mode use `headle
 
 #### Defined in
 
-[src/sdk/models.ts:1980](https://github.com/harrisbmark/livecodes/blob/e37354253f1250751cfa148e507487c0f307b881/src/sdk/models.ts#L1980)
+[src/sdk/models.ts:2009](https://github.com/harrisbmark/livecodes/blob/b52962f3b201d335eb27e625d0f2e86a534e4856/src/sdk/models.ts#L2009)
